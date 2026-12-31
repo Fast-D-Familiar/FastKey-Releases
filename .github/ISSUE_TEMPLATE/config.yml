@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Report
+    url: https://github.com/Fast-D-Familiar/FastKey-Releases/security/policy
+    about: Read the security policy before reporting a vulnerability. Never post exploit details in public issues.
