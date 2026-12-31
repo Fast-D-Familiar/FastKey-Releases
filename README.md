@@ -9,3 +9,8 @@ Copyright © 2026 Fast'D Familiar.
 All Rights Reserved.
 
 Approved release packages will include applicable license and notices.
+
+## Support
+
+- [Bug reports, feature requests and support](https://github.com/Fast-D-Familiar/FastKey-Releases/issues/new/choose)
+- [Security reporting policy](https://github.com/Fast-D-Familiar/FastKey-Releases/security/policy) — report vulnerabilities privately when available. Never post sensitive information in public issues.
