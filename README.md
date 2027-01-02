@@ -4,7 +4,7 @@ Fast'D Familiar · Universal Windows hotkey and productivity tool (x64).
 
 FastKey lets users trigger reusable text, image sequences, dynamic variables and clipboard actions with configurable hotkeys and profiles in compatible Windows applications, including document editors, browsers and messaging apps. It is independent of any particular messaging service. Compatibility depends on the target application's input and clipboard support.
 
-FastKey is an independent product, not affiliated with or endorsed by third-party services. Use only authorized devices, accounts and applications, and follow applicable target-service rules, particularly for automated message submission.
+FastKey is independently developed by Fast'D Familiar. FastKey makes no claim of partnership, affiliation, sponsorship, endorsement or official authorization by any third-party application, service, or provider. Compatibility with a third-party application does not imply any such relationship. Use only authorized devices, accounts and applications, and follow applicable target-service rules, particularly for automated message submission.
 
 This repository is reserved for approved compiled FastKey releases, SHA-256 checksums and release metadata. No public Stable binary is currently approved. Private source code and user data are not distributed here.
 
