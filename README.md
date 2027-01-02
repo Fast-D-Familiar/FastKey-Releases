@@ -6,7 +6,7 @@ FastKey lets users trigger reusable text, image sequences, dynamic variables and
 
 FastKey is independently developed by Fast'D Familiar. FastKey makes no claim of partnership, affiliation, sponsorship, endorsement or official authorization by any third-party application, service, or provider. Compatibility with a third-party application does not imply any such relationship. Use only authorized devices, accounts and applications, and follow applicable target-service rules, particularly for automated message submission.
 
-This repository is reserved for approved compiled FastKey releases, SHA-256 checksums and release metadata. No public Stable binary is currently approved. Private source code and user data are not distributed here.
+This repository is reserved for approved compiled FastKey releases, SHA-256 checksums and release metadata. The owner-approved V0.2.3 Stable Windows x64 Portable release is available on the [official Releases page](https://github.com/Fast-D-Familiar/FastKey-Releases/releases/tag/v0.2.3). Verify SHA-256 before installation. Third-party platform-use permission has not been verified; follow the included Terms of Use. Private source code and user data are not distributed here.
 
 Copyright © 2026 Fast'D Familiar.
 
